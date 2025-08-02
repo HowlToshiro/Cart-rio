@@ -120,6 +120,7 @@ int main()
 		printf("\t1 - Registrar nomes\n");
 		printf("\t2 - Consultar nomes\n");
 		printf("\t3 - Deletar nomes\n"); 
+		printf("\t4 - Sair\n");
 		printf("Opção: ");//fim do menu
 	
 		scanf("%d", &opcao); //vai transformar a variavel na opção que o usuario digitar
@@ -139,6 +140,11 @@ int main()
 				
 			case 3:
 			deletar();
+			break;
+			
+			case 4:
+			printf("Obrigado pela escolha!\n");
+			return 0;
 			break;
 			
 			default: //caso nao for nenhuma das opções anteriores
